@@ -20,12 +20,15 @@ Available from: https://github.com/ole00/afterburner
 
 1.   Write the image map.pld file for the target device
 
-2.   Compile using GALasm to produce the map.jed
-    $ galasm map.pld
+2.Compile using GALasm to produce the map.jed
+
+       $ galasm map.pld
 
 3.   Erase the target device
-    $ afterburner e -t GAL22V10 -d /dev/ttyACM0
+
+        $ afterburner e -t GAL22V10 -d /dev/ttyACM0
 
 4.   Program the target device
-    $ afterburner wv -t GAL22V10 -d /dev/ttyACM0 -f map.jed
+
+        $ afterburner wv -t GAL22V10 -d /dev/ttyACM0 -f map.jed
 
