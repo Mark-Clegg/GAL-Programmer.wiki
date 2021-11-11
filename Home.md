@@ -8,14 +8,12 @@ This is a simple Arduino UNO based GAL Programmer for use with GALasm and afterb
 
 ## GALasm
 
-Fuse map compiler
-
+Fuse map compiler  
 Available from: https://github.com/daveho/GALasm
 
 ## AfterBurner
 
-Arduino sketch to program the pre-compiled jed files into the GAL
-
+Arduino sketch to program the pre-compiled jed files into the GAL  
 Available from: https://github.com/ole00/afterburner
 
 # Basic Instructions
